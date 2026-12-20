@@ -71,33 +71,6 @@ Retail-Sales-Analysis/
 
 ![Product Sales](charts/product_sales.png)
 
-## Business Insights
-
-### 1. Category-wise Sales Performance
-Analyze which product category generates the highest revenue.
-
-**Finding:** Add your actual result here.
-
-### 2. Region-wise Sales Performance
-Identify the region contributing the most to total sales.
-
-**Finding:** Add your actual result here.
-
-### 3. Monthly Sales Trends
-Analyze monthly sales fluctuations and identify the highest-performing month.
-
-**Finding:** Add your actual result here.
-
-### 4. Payment Method Analysis
-Identify the most frequently used payment method.
-
-**Finding:** Add your actual result here.
-
-### 5. Product-wise Sales Performance
-Identify the products generating the highest revenue.
-
-**Finding:** Add your actual result here.
-
 ## How to Run the Project
 
 ### 1. Clone the repository
