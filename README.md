@@ -76,7 +76,7 @@ Retail-Sales-Analysis/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/harshcode42/Retail-Sales-Analysis)
 ```
 
 ### 2. Navigate to the project
