@@ -1,0 +1,393 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Region,Sales_Channel,Quantity,Unit_Price,Order_Amount,Customer_Rating,Payment_Status,Sales_Rep
+ORD-1001,2025-04-25,CUST-0118,Laptop,Electronics,North,Online,5.0,799.0,3995.0,5.0,Refunded,Aarav Sharma
+ORD-1002,2025-09-16,CUST-0178,Laptop,Electronics,North,Retail Store,4.0,799.0,3196.0,5.0,Refunded,Ananya Singh
+ORD-1003,2025-03-23,CUST-0155,Perfume,Beauty,East,Mobile App,5.0,199.0,995.0,2.0,Pending,Neha Gupta
+ORD-1004,2025-07-03,CUST-0145,Laptop,Electronics,Central,Mobile App,7.0,299.0,2093.0,1.0,Refunded,Ishaan Mehta
+ORD-1005,2025-05-31,CUST-0180,Monitor,Electronics,East,Retail Store,2.0,5999.0,11998.0,1.0,Paid,Ananya Singh
+ORD-1006,2025-07-14,CUST-0136,Mixer,Home & Kitchen,West,Mobile App,4.0,299.0,1196.0,3.0,Failed,Neha Gupta
+ORD-1007,2025-11-22,CUST-0122,Jacket,Clothing,Central,Retail Store,2.0,12999.0,25998.0,2.0,Refunded,Kabir Khan
+ORD-1008,2025-01-17,CUST-0108,Blender,Home & Kitchen,South,Online,4.0,45999.0,183996.0,3.0,Refunded,Vikram Rao
+ORD-1009,2025-12-02,CUST-0164,Smartphone,Electronics,West,Phone Order,6.0,799.0,4794.0,2.0,Failed,Rohan Verma
+ORD-1010,2025-08-08,CUST-0175,Hoodie,Clothing,West,Mobile App,5.0,12999.0,64995.0,2.0,Pending,Ishaan Mehta
+ORD-1011,2025-03-20,CUST-0121,Face Wash,Beauty,West,Online,1.0,299.0,299.0,4.0,Refunded,Sara Thomas
+ORD-1012,2025-01-06,CUST-0115,Perfume,Beauty,Central,Mobile App,5.0,5999.0,29995.0,3.0,Paid,Vikram Rao
+ORD-1013,2025-05-15,CUST-0165,Moisturizer,Beauty,South,Online,8.0,199.0,1592.0,3.0,Pending,Rohan Verma
+ORD-1014,2025-06-15,CUST-0163,Cookware Set,Home & Kitchen,North,Online,1.0,12999.0,12999.0,3.0,Failed,Ananya Singh
+ORD-1015,2025-09-06,CUST-0136,Smartphone,Electronics,Central,Retail Store,2.0,299.0,598.0,2.0,Refunded,Ishaan Mehta
+ORD-1016,2025-10-04,CUST-0126,Jacket,Clothing,East,Phone Order,7.0,799.0,5593.0,3.0,Refunded,Ishaan Mehta
+ORD-1017,2025-02-02,CUST-0144,Face Wash,Beauty,North,Retail Store,4.0,799.0,3196.0,5.0,Pending,Aarav Sharma
+ORD-1018,2025-01-17,CUST-0143,Laptop,Electronics,North,Retail Store,4.0,299.0,1196.0,3.0,Refunded,Ananya Singh
+ORD-1019,2025-08-31,CUST-0153,Cricket Bat,Sports,South,Online,8.0,799.0,5996.0,1.0,Refunded,Neha Gupta
+ORD-1020,2025-12-11,CUST-0113,Sunscreen,Beauty,North,Phone Order,8.0,199.0,1592.0,3.0,Paid,Ananya Singh
+ORD-1021,2025-08-05,CUST-0124,Jeans,Clothing,East,Phone Order,8.0,499.0,3992.0,2.0,Paid,Meera Joshi
+ORD-1022,2025-10-04,CUST-0102,Football,Sports,North,Retail Store,1.0,45999.0,45999.0,2.0,Refunded,Meera Joshi
+ORD-1023,2025-03-26,CUST-0149,Laptop,Beauty,North,Phone Order,7.0,199.0,1393.0,3.0,Refunded,Vikram Rao
+ORD-1024,2025-04-08,CUST-0138,Perfume,Beauty,South,Online,8.0,499.0,3992.0,5.0,Paid,Neha Gupta
+ORD-1025,2025-09-29,CUST-0121,Laptop,Electronics,North,Online,8.0,5999.0,47992.0,2.0,Paid,Sara Thomas
+ORD-1026,2025-10-19,CUST-0132,Smartphone,Electronics,Central,Online,7.0,299.0,2093.0,5.0,Paid,Kabir Khan
+ORD-1027,2025-04-15,CUST-0141,Badminton Racket,Sports,Central,Mobile App,6.0,999.0,5994.0,4.0,Pending,Vikram Rao
+ORD-1028,2025-08-23,CUST-0180,Shampoo,Beauty,Central,Online,2.0,199.0,398.0,1.0,Pending,Ishaan Mehta
+ORD-1029,2025-05-06,CUST-0148,Cookware Set,Home & Kitchen,East,Retail Store,6.0,299.0,1794.0,4.0,Failed,Sara Thomas
+ORD-1030,2025-02-23,CUST-0118,Football,Sports,East,Online,5.0,45999.0,229995.0,1.0,Pending,Vikram Rao
+ORD-1031,2025-04-15,CUST-0134,Blender,Home & Kitchen,Central,Phone Order,4.0,1499.0,5996.0,3.0,Paid,Priya Patel
+ORD-1032,2025-06-20,CUST-0117,Shampoo,Beauty,Central,Retail Store,1.0,199.0,199.0,4.0,Refunded,Ishaan Mehta
+ORD-1033,2025-10-07,CUST-0105,Laptop,Electronics,East,Retail Store,2.0,499.0,998.0,4.0,Pending,Aarav Sharma
+ORD-1034,2025-04-18,CUST-0132,Desk Lamp,Home & Kitchen,North,Mobile App,1.0,1499.0,1499.0,5.0,Refunded,Sara Thomas
+ORD-1035,2025-07-31,CUST-0104,Jeans,Clothing,South,Mobile App,3.0,499.0,1497.0,4.0,Pending,Vikram Rao
+ORD-1036,2025-08-29,CUST-0129,T-Shirt,Clothing,South,Phone Order,7.0,199.0,1393.0,3.0,Failed,Ananya Singh
+ORD-1037,2025-06-18,CUST-0136,T-Shirt,Clothing,North,Mobile App,4.0,2499.0,9996.0,3.0,Refunded,Ishaan Mehta
+ORD-1038,2025-04-02,CUST-0175,Mixer,Home & Kitchen,East,Online,2.0,999.0,1998.0,1.0,Refunded,Neha Gupta
+ORD-1039,2025-01-17,CUST-0125,Water Bottle,Home & Kitchen,East,Online,2.0,2499.0,4998.0,4.0,Paid,Ishaan Mehta
+ORD-1040,2025-02-05,CUST-0143,Cricket Bat,Sports,Central,Mobile App,6.0,2499.0,14994.0,1.0,Failed,Ishaan Mehta
+ORD-1041,2025-12-23,CUST-0138,Water Bottle,Home & Kitchen,Central,Retail Store,6.0,2499.0,14994.0,2.0,Refunded,Neha Gupta
+ORD-1042,2025-10-08,CUST-0101,Hoodie,Clothing,East,Mobile App,5.0,2499.0,12495.0,2.0,Refunded,Sara Thomas
+ORD-1043,2025-08-15,CUST-0128,Yoga Mat,Sports,Central,Phone Order,8.0,3999.0,31992.0,2.0,Paid,Vikram Rao
+ORD-1044,2025-05-01,CUST-0140,Badminton Racket,Sports,South,Retail Store,6.0,299.0,1794.0,2.0,Paid,Aarav Sharma
+ORD-1045,2025-08-01,CUST-0174,Sneakers,Clothing,South,Phone Order,2.0,3999.0,7998.0,4.0,Refunded,Ananya Singh
+ORD-1046,2025-04-23,CUST-0123,T-Shirt,Clothing,Central,Phone Order,2.0,2499.0,4998.0,1.0,Pending,Priya Patel
+ORD-1047,2025-09-29,CUST-0172,Moisturizer,Beauty,Central,Mobile App,8.0,45999.0,367992.0,4.0,Refunded,Ishaan Mehta
+ORD-1048,2025-05-13,CUST-0132,Moisturizer,Beauty,East,Phone Order,8.0,3999.0,31992.0,2.0,Failed,Meera Joshi
+ORD-1049,2025-06-21,CUST-0141,Headphones,Electronics,Central,Online,4.0,999.0,3996.0,2.0,Pending,Ananya Singh
+ORD-1050,2025-08-01,CUST-0153,Moisturizer,Beauty,East,Phone Order,4.0,299.0,1196.0,4.0,Paid,Ananya Singh
+ORD-1051,2025-07-14,CUST-0162,Sunscreen,Beauty,North,Mobile App,1.0,12999.0,12999.0,3.0,Refunded,Kabir Khan
+ORD-1052,2025-04-23,CUST-0135,Badminton Racket,Sports,West,Phone Order,4.0,3999.0,15996.0,1.0,Refunded,Neha Gupta
+ORD-1053,2025-11-15,CUST-0169,Moisturizer,Beauty,North,Phone Order,8.0,499.0,3992.0,5.0,Paid,Priya Patel
+ORD-1054,2025-01-26,CUST-0134,Moisturizer,Beauty,West,Mobile App,8.0,499.0,3992.0,2.0,Refunded,Neha Gupta
+ORD-1055,2025-05-10,CUST-0111,Water Bottle,Home & Kitchen,West,Online,5.0,2499.0,12495.0,5.0,Paid,Neha Gupta
+ORD-1056,2025-05-07,CUST-0126,T-Shirt,Clothing,North,Retail Store,1.0,199.0,199.0,2.0,Pending,Meera Joshi
+ORD-1057,2025-12-25,CUST-0133,Keyboard,Electronics,East,Retail Store,4.0,3999.0,15996.0,5.0,Paid,Rohan Verma
+ORD-1058,2025-10-22,CUST-0149,Mixer,Home & Kitchen,West,Retail Store,1.0,999.0,999.0,1.0,Pending,Priya Patel
+ORD-1059,2025-01-22,CUST-0145,Blender,Home & Kitchen,Central,Phone Order,2.0,12999.0,25998.0,3.0,Paid,Ishaan Mehta
+ORD-1060,2025-02-24,CUST-0156,Mixer,Home & Kitchen,East,Phone Order,7.0,3999.0,27993.0,2.0,Refunded,Rohan Verma
+ORD-1061,2025-08-12,CUST-0176,Yoga Mat,Sports,East,Mobile App,8.0,3999.0,31992.0,2.0,Paid,Vikram Rao
+ORD-1062,2025-11-09,CUST-0149,Moisturizer,Beauty,East,Online,8.0,12999.0,103992.0,4.0,Failed,Rohan Verma
+ORD-1063,2025-06-24,CUST-0136,Moisturizer,Beauty,Central,Mobile App,6.0,999.0,5994.0,5.0,Paid,Ishaan Mehta
+ORD-1064,2025-09-08,CUST-0172,T-Shirt,Electronics,South,Phone Order,4.0,2499.0,9996.0,4.0,Refunded,Aarav Sharma
+ORD-1065,2025-12-21,CUST-0132,Headphones,Electronics,East,Mobile App,4.0,2499.0,9996.0,4.0,Failed,Kabir Khan
+ORD-1066,2025-05-19,CUST-0140,Yoga Mat,Sports,East,Retail Store,6.0,3999.0,23994.0,1.0,Pending,Neha Gupta
+ORD-1067,2025-04-21,CUST-0162,Keyboard,Electronics,East,Mobile App,3.0,799.0,2397.0,1.0,Pending,Vikram Rao
+ORD-1068,2025-01-08,CUST-0169,Jacket,Clothing,South,Mobile App,3.0,999.0,2997.0,1.0,Paid,Ishaan Mehta
+ORD-1069,2025-01-07,CUST-0174,Cookware Set,Home & Kitchen,East,Phone Order,8.0,299.0,2392.0,4.0,Refunded,Neha Gupta
+ORD-1070,2025-02-28,CUST-0109,T-Shirt,Clothing,West,Phone Order,5.0,3999.0,19995.0,1.0,Paid,Rohan Verma
+ORD-1071,2025-05-08,CUST-0116,Hoodie,Clothing,Central,Phone Order,5.0,299.0,1495.0,5.0,Pending,Ishaan Mehta
+ORD-1072,2025-10-29,CUST-0155,Sunscreen,Beauty,East,Online,8.0,999.0,7992.0,5.0,Paid,Ananya Singh
+ORD-1073,2025-05-03,CUST-0123,Jacket,Clothing,Central,Online,2.0,1499.0,998.0,2.0,Paid,Kabir Khan
+ORD-1074,2025-01-17,CUST-0130,Perfume,Beauty,East,Mobile App,8.0,999.0,7992.0,4.0,Paid,Ananya Singh
+ORD-1075,2025-02-28,CUST-0170,Blender,Home & Kitchen,South,Retail Store,4.0,2499.0,9996.0,3.0,Pending,Priya Patel
+ORD-1076,2025-10-19,CUST-0137,Smartphone,Electronics,West,Online,5.0,12999.0,64995.0,4.0,Failed,Kabir Khan
+ORD-1077,2025-02-11,CUST-0177,Blender,Home & Kitchen,North,Phone Order,8.0,3999.0,31992.0,3.0,Failed,Aarav Sharma
+ORD-1078,2025-05-18,CUST-0174,Smartphone,Electronics,North,Retail Store,1.0,45999.0,45999.0,4.0,Refunded,Vikram Rao
+ORD-1079,2025-09-09,CUST-0112,Hoodie,Clothing,West,Mobile App,7.0,45999.0,321993.0,4.0,Failed,Neha Gupta
+ORD-1080,2025-12-22,CUST-0164,Smartphone,Electronics,East,Phone Order,6.0,2499.0,14994.0,5.0,Paid,Meera Joshi
+ORD-1081,2025-03-01,CUST-0152,Headphones,Electronics,Central,Online,5.0,1499.0,7495.0,5.0,Refunded,Kabir Khan
+ORD-1082,2025-09-13,CUST-0157,Smartphone,Electronics,North,Retail Store,6.0,12999.0,77994.0,3.0,Pending,Vikram Rao
+ORD-1083,2025-11-19,CUST-0178,Sunscreen,Beauty,South,Retail Store,2.0,199.0,398.0,3.0,Paid,Ishaan Mehta
+ORD-1084,2025-08-25,CUST-0116,Face Wash,Beauty,South,Phone Order,4.0,299.0,1196.0,3.0,Failed,Kabir Khan
+ORD-1085,2025-10-10,CUST-0119,Sunscreen,Beauty,West,Retail Store,4.0,3999.0,15996.0,5.0,Pending,Priya Patel
+ORD-1086,2025-05-17,CUST-0101,Water Bottle,Home & Kitchen,East,Mobile App,6.0,5999.0,35994.0,5.0,Refunded,Rohan Verma
+ORD-1087,2025-06-20,CUST-0171,Perfume,Beauty,Central,Phone Order,8.0,1499.0,11992.0,4.0,Failed,Ananya Singh
+ORD-1088,2025-07-30,CUST-0106,Hoodie,Clothing,East,Phone Order,7.0,799.0,5593.0,4.0,Refunded,Rohan Verma
+ORD-1089,2025-10-30,CUST-0136,Face Wash,Beauty,North,Phone Order,3.0,5999.0,17997.0,1.0,Refunded,Aarav Sharma
+ORD-1090,2025-08-29,CUST-0134,Sneakers,Clothing,East,Phone Order,3.0,299.0,897.0,1.0,Failed,Ishaan Mehta
+ORD-1091,2025-01-19,CUST-0180,Shampoo,Beauty,North,Retail Store,8.0,5999.0,47992.0,3.0,Pending,Priya Patel
+ORD-1092,2025-03-27,CUST-0139,Face Wash,Beauty,North,Online,2.0,3999.0,7998.0,3.0,Paid,Vikram Rao
+ORD-1093,2025-05-06,CUST-0168,Desk Lamp,Home & Kitchen,West,Retail Store,7.0,499.0,3493.0,2.0,Pending,Priya Patel
+ORD-1094,2025-10-26,CUST-0119,Running Shoes,Sports,South,Phone Order,4.0,3999.0,15996.0,3.0,Refunded,Vikram Rao
+ORD-1095,2025-10-07,CUST-0121,Monitor,Electronics,North,Phone Order,5.0,45999.0,229995.0,3.0,Failed,Kabir Khan
+ORD-1096,2025-07-16,CUST-0162,Water Bottle,Home & Kitchen,North,Retail Store,5.0,799.0,3995.0,4.0,Failed,Sara Thomas
+ORD-1097,2025-07-22,CUST-0136,Desk Lamp,Home & Kitchen,North,Online,1.0,45999.0,45999.0,5.0,Refunded,Vikram Rao
+ORD-1098,2025-11-22,CUST-0125,Hoodie,Clothing,Central,Mobile App,6.0,799.0,4794.0,2.0,Paid,Aarav Sharma
+ORD-1099,2025-07-06,CUST-0117,Water Bottle,Home & Kitchen,North,Mobile App,1.0,12999.0,12999.0,3.0,Refunded,Rohan Verma
+ORD-1100,2025-09-14,CUST-0135,Laptop,Clothing,South,Mobile App,6.0,5999.0,35994.0,4.0,Failed,Neha Gupta
+ORD-1101,2025-04-26,CUST-0151,Monitor,Electronics,Central,Mobile App,2.0,499.0,998.0,1.0,Refunded,Aarav Sharma
+ORD-1102,2025-07-08,CUST-0134,Blender,Home & Kitchen,Central,Phone Order,2.0,3999.0,7998.0,3.0,Paid,Ananya Singh
+ORD-1103,2025-04-24,CUST-0109,Face Wash,Beauty,West,Mobile App,6.0,12999.0,77994.0,4.0,Paid,Rohan Verma
+ORD-1104,2025-03-01,CUST-0113,Laptop,Electronics,South,Retail Store,5.0,3999.0,19995.0,4.0,Refunded,Neha Gupta
+ORD-1105,2025-12-02,CUST-0113,Running Shoes,Sports,West,Phone Order,3.0,2499.0,7497.0,3.0,Paid,Neha Gupta
+ORD-1106,2025-07-05,CUST-0113,Sneakers,Clothing,East,Mobile App,8.0,799.0,6392.0,1.0,Refunded,Vikram Rao
+ORD-1107,2025-12-06,CUST-0128,T-Shirt,Clothing,Central,Online,8.0,299.0,2392.0,1.0,Failed,Ananya Singh
+ORD-1108,2025-10-11,CUST-0127,Hoodie,Clothing,Central,Retail Store,4.0,299.0,1196.0,2.0,Failed,Rohan Verma
+ORD-1109,2025-03-08,CUST-0170,Football,Sports,East,Retail Store,5.0,499.0,2495.0,1.0,Paid,Rohan Verma
+ORD-1110,2025-06-15,CUST-0103,Headphones,Electronics,South,Mobile App,4.0,12999.0,51996.0,1.0,Pending,Kabir Khan
+ORD-1111,2025-08-18,CUST-0147,Football,Sports,Central,Online,2.0,3999.0,7998.0,4.0,Pending,Sara Thomas
+ORD-1112,2025-01-17,CUST-0104,Keyboard,Electronics,North,Phone Order,5.0,3999.0,19995.0,4.0,Refunded,Priya Patel
+ORD-1113,2025-06-14,CUST-0178,Sunscreen,Beauty,South,Online,2.0,299.0,598.0,2.0,Failed,Sara Thomas
+ORD-1114,2025-11-02,CUST-0168,Badminton Racket,Sports,East,Phone Order,6.0,2499.0,14994.0,5.0,Refunded,Priya Patel
+ORD-1115,2025-08-20,CUST-0130,Keyboard,Electronics,West,Mobile App,4.0,2499.0,9996.0,4.0,Refunded,Kabir Khan
+ORD-1116,2025-12-07,CUST-0133,Headphones,Electronics,East,Retail Store,7.0,1499.0,10493.0,4.0,Paid,Priya Patel
+ORD-1117,2025-07-10,CUST-0117,Laptop,Electronics,Central,Online,7.0,299.0,2093.0,5.0,Failed,Priya Patel
+ORD-1118,2025-05-28,CUST-0177,Shampoo,Beauty,East,Mobile App,7.0,199.0,1393.0,1.0,Refunded,Rohan Verma
+ORD-1119,2025-10-12,CUST-0148,Moisturizer,Beauty,North,Mobile App,2.0,1499.0,2998.0,5.0,Pending,Kabir Khan
+ORD-1120,2025-12-03,CUST-0135,Badminton Racket,Sports,North,Retail Store,1.0,12999.0,12999.0,3.0,Failed,Neha Gupta
+ORD-1121,2025-10-17,CUST-0152,Mixer,Home & Kitchen,North,Retail Store,3.0,499.0,1497.0,1.0,Paid,Ishaan Mehta
+ORD-1122,2025-06-24,CUST-0121,Sneakers,Clothing,East,Mobile App,7.0,3999.0,27993.0,3.0,Paid,Aarav Sharma
+ORD-1123,2025-02-11,CUST-0135,Jeans,Clothing,West,Phone Order,1.0,45999.0,45999.0,4.0,Refunded,Kabir Khan
+ORD-1124,2025-08-09,CUST-0115,Cookware Set,Home & Kitchen,East,Phone Order,2.0,1499.0,2998.0,5.0,Failed,Aarav Sharma
+ORD-1125,2025-04-15,CUST-0139,Sneakers,Clothing,South,Retail Store,1.0,199.0,199.0,3.0,Failed,Neha Gupta
+ORD-1126,2025-03-31,CUST-0117,Laptop,Electronics,West,Retail Store,8.0,2499.0,19992.0,5.0,Failed,Priya Patel
+ORD-1127,2025-08-24,CUST-0110,Face Wash,Beauty,East,Phone Order,7.0,199.0,1393.0,5.0,Refunded,Kabir Khan
+ORD-1128,2025-06-16,CUST-0122,Mixer,Home & Kitchen,Central,Phone Order,7.0,199.0,1393.0,3.0,Paid,Kabir Khan
+ORD-1129,2025-07-25,CUST-0168,Smartphone,Electronics,North,Phone Order,7.0,12999.0,90993.0,3.0,Failed,Ananya Singh
+ORD-1130,2025-11-21,CUST-0115,Cookware Set,Home & Kitchen,Central,Retail Store,2.0,5999.0,11998.0,3.0,Failed,Rohan Verma
+ORD-1131,2025-04-12,CUST-0123,T-Shirt,Clothing,Central,Retail Store,3.0,999.0,2997.0,1.0,Pending,Meera Joshi
+ORD-1132,2025-10-17,CUST-0180,Perfume,Beauty,East,Mobile App,8.0,45999.0,367992.0,2.0,Refunded,Priya Patel
+ORD-1133,2025-10-30,CUST-0108,Sunscreen,Beauty,East,Online,5.0,999.0,4995.0,3.0,Refunded,Meera Joshi
+ORD-1134,2025-02-09,CUST-0112,Laptop,Electronics,Central,Phone Order,6.0,999.0,5994.0,4.0,Paid,Meera Joshi
+ORD-1135,2025-09-01,CUST-0165,Cricket Bat,Sports,South,Online,6.0,12999.0,77994.0,4.0,Paid,Neha Gupta
+ORD-1136,2025-05-07,CUST-0157,Keyboard,Electronics,West,Retail Store,3.0,199.0,597.0,3.0,Failed,Vikram Rao
+ORD-1137,2025-11-03,CUST-0107,Sunscreen,Beauty,East,Online,6.0,45999.0,275994.0,3.0,Paid,Ishaan Mehta
+ORD-1138,2025-11-05,CUST-0120,Shampoo,Beauty,East,Online,5.0,45999.0,229995.0,5.0,Pending,Neha Gupta
+ORD-1139,2025-12-29,CUST-0111,Water Bottle,Home & Kitchen,East,Phone Order,3.0,12999.0,38997.0,3.0,Pending,Ishaan Mehta
+ORD-1140,2025-07-05,CUST-0140,Monitor,Electronics,South,Retail Store,6.0,199.0,1194.0,3.0,Refunded,Ananya Singh
+ORD-1141,2025-06-01,CUST-0113,Jeans,Clothing,Central,Online,3.0,299.0,897.0,3.0,Pending,Sara Thomas
+ORD-1142,2025-12-21,CUST-0180,Moisturizer,Beauty,South,Phone Order,3.0,499.0,1497.0,1.0,Refunded,Neha Gupta
+ORD-1143,2025-04-30,CUST-0169,Sneakers,Clothing,South,Mobile App,5.0,3999.0,19995.0,4.0,Pending,Neha Gupta
+ORD-1144,2025-07-15,CUST-0165,Running Shoes,Sports,Central,Phone Order,8.0,999.0,7992.0,2.0,Pending,Sara Thomas
+ORD-1145,2025-09-04,CUST-0148,Jacket,Clothing,Central,Online,1.0,45999.0,5996.0,5.0,Paid,Vikram Rao
+ORD-1146,2025-09-20,CUST-0119,Smartphone,Electronics,West,Online,5.0,3999.0,19995.0,2.0,Refunded,Neha Gupta
+ORD-1147,2025-09-15,CUST-0148,Monitor,Electronics,South,Phone Order,1.0,2499.0,2499.0,1.0,Failed,Ananya Singh
+ORD-1148,2025-06-21,CUST-0119,Headphones,Electronics,South,Online,2.0,45999.0,91998.0,3.0,Refunded,Rohan Verma
+ORD-1149,2025-01-10,CUST-0133,Sunscreen,Beauty,South,Retail Store,1.0,299.0,299.0,5.0,Refunded,Priya Patel
+ORD-1150,2025-01-25,CUST-0131,Cookware Set,Home & Kitchen,West,Phone Order,5.0,299.0,1495.0,1.0,Paid,Meera Joshi
+ORD-1151,2025-09-21,CUST-0174,Badminton Racket,Sports,South,Retail Store,1.0,45999.0,45999.0,3.0,Refunded,Aarav Sharma
+ORD-1152,2025-08-02,CUST-0124,Yoga Mat,Sports,North,Mobile App,4.0,12999.0,51996.0,1.0,Paid,Kabir Khan
+ORD-1153,2025-05-10,CUST-0103,Face Wash,Beauty,East,Online,7.0,1499.0,10493.0,3.0,Pending,Priya Patel
+ORD-1154,2025-06-30,CUST-0170,Yoga Mat,Sports,East,Retail Store,3.0,199.0,597.0,4.0,Refunded,Rohan Verma
+ORD-1155,2025-05-31,CUST-0126,T-Shirt,Clothing,North,Retail Store,8.0,199.0,1592.0,1.0,Failed,Vikram Rao
+ORD-1156,2025-01-19,CUST-0125,Running Shoes,Sports,East,Mobile App,8.0,999.0,7992.0,1.0,Failed,Vikram Rao
+ORD-1157,2025-08-14,CUST-0150,Headphones,Electronics,East,Phone Order,7.0,2499.0,17493.0,4.0,Refunded,Neha Gupta
+ORD-1158,2025-02-10,CUST-0156,Yoga Mat,Sports,Central,Retail Store,2.0,2499.0,4998.0,5.0,Failed,Neha Gupta
+ORD-1159,2025-06-01,CUST-0140,Laptop,Electronics,West,Phone Order,6.0,45999.0,275994.0,2.0,Refunded,Neha Gupta
+ORD-1160,2025-08-11,CUST-0136,Face Wash,Beauty,North,Online,6.0,12999.0,77994.0,4.0,Failed,Ishaan Mehta
+ORD-1161,2025-12-14,CUST-0157,T-Shirt,Clothing,North,Retail Store,3.0,12999.0,38997.0,1.0,Pending,Neha Gupta
+ORD-1162,2025-03-20,CUST-0158,Water Bottle,Home & Kitchen,East,Mobile App,1.0,12999.0,12999.0,4.0,Paid,Sara Thomas
+ORD-1163,2025-06-10,CUST-0136,Hoodie,Clothing,South,Online,6.0,2499.0,14994.0,1.0,Pending,Meera Joshi
+ORD-1164,2025-05-14,CUST-0158,Running Shoes,Sports,South,Mobile App,2.0,999.0,1998.0,4.0,Pending,Priya Patel
+ORD-1165,2025-08-16,CUST-0112,T-Shirt,Clothing,East,Mobile App,8.0,499.0,3992.0,1.0,Failed,Vikram Rao
+ORD-1166,2025-04-25,CUST-0116,Jeans,Clothing,South,Retail Store,6.0,5999.0,35994.0,2.0,Refunded,Aarav Sharma
+ORD-1167,2025-10-10,CUST-0117,Blender,Home & Kitchen,Central,Online,6.0,3999.0,23994.0,1.0,Failed,Kabir Khan
+ORD-1168,2025-10-22,CUST-0110,Perfume,Beauty,South,Mobile App,7.0,2499.0,17493.0,1.0,Refunded,Meera Joshi
+ORD-1169,2025-11-24,CUST-0176,Yoga Mat,Sports,South,Retail Store,3.0,5999.0,17997.0,4.0,Paid,Neha Gupta
+ORD-1170,2025-03-24,CUST-0142,Cricket Bat,Sports,South,Mobile App,5.0,499.0,2495.0,5.0,Failed,Priya Patel
+ORD-1171,2025-11-17,CUST-0139,Cookware Set,Home & Kitchen,Central,Online,5.0,499.0,2495.0,5.0,Pending,Sara Thomas
+ORD-1172,2025-11-16,CUST-0178,Cricket Bat,Sports,East,Online,3.0,45999.0,137997.0,1.0,Paid,Aarav Sharma
+ORD-1173,2025-08-02,CUST-0180,Yoga Mat,Sports,North,Phone Order,4.0,12999.0,51996.0,5.0,Failed,Vikram Rao
+ORD-1174,2025-08-21,CUST-0110,Moisturizer,Beauty,North,Retail Store,7.0,999.0,6993.0,4.0,Refunded,Meera Joshi
+ORD-1175,2025-03-15,CUST-0136,Moisturizer,Beauty,East,Mobile App,6.0,12999.0,77994.0,4.0,Pending,Neha Gupta
+ORD-1176,2025-05-04,CUST-0160,Badminton Racket,Sports,North,Mobile App,2.0,1499.0,2998.0,4.0,Pending,Rohan Verma
+ORD-1177,2025-11-12,CUST-0154,Laptop,Electronics,South,Retail Store,5.0,2499.0,12495.0,3.0,Failed,Ananya Singh
+ORD-1178,2025-06-07,CUST-0164,Sneakers,Clothing,North,Online,8.0,3999.0,31992.0,4.0,Refunded,Ananya Singh
+ORD-1179,2025-01-26,CUST-0137,Hoodie,Clothing,West,Phone Order,6.0,199.0,1194.0,3.0,Paid,Priya Patel
+ORD-1180,2025-07-26,CUST-0147,Moisturizer,Beauty,North,Phone Order,5.0,1499.0,7495.0,1.0,Pending,Neha Gupta
+ORD-1181,2025-09-16,CUST-0158,Yoga Mat,Sports,Central,Mobile App,2.0,2499.0,4998.0,5.0,Paid,Rohan Verma
+ORD-1182,2025-10-13,CUST-0147,Monitor,Electronics,South,Retail Store,6.0,1499.0,8994.0,5.0,Refunded,Ishaan Mehta
+ORD-1183,2025-06-20,CUST-0161,Laptop,Electronics,Central,Phone Order,1.0,499.0,499.0,2.0,Pending,Neha Gupta
+ORD-1184,2025-11-12,CUST-0139,Yoga Mat,Sports,Central,Mobile App,3.0,2499.0,7497.0,5.0,Refunded,Sara Thomas
+ORD-1185,2025-06-19,CUST-0115,Water Bottle,Home & Kitchen,West,Mobile App,1.0,1499.0,1499.0,1.0,Refunded,Vikram Rao
+ORD-1186,2025-10-26,CUST-0162,Badminton Racket,Sports,South,Phone Order,4.0,199.0,796.0,2.0,Pending,Aarav Sharma
+ORD-1187,2025-08-14,CUST-0141,Football,Sports,West,Retail Store,4.0,199.0,796.0,4.0,Pending,Kabir Khan
+ORD-1188,2025-12-28,CUST-0118,Badminton Racket,Sports,Central,Retail Store,8.0,199.0,1592.0,5.0,Failed,Meera Joshi
+ORD-1189,2025-08-24,CUST-0169,Running Shoes,Electronics,East,Mobile App,6.0,499.0,2994.0,3.0,Refunded,Ananya Singh
+ORD-1190,2025-06-02,CUST-0137,Jacket,Clothing,South,Phone Order,5.0,799.0,3995.0,3.0,Refunded,Neha Gupta
+ORD-1191,2025-10-21,CUST-0170,Yoga Mat,Sports,West,Phone Order,5.0,299.0,1495.0,3.0,Pending,Vikram Rao
+ORD-1192,2025-08-15,CUST-0133,Headphones,Electronics,West,Retail Store,2.0,1499.0,2998.0,2.0,Failed,Ishaan Mehta
+ORD-1193,2025-10-28,CUST-0131,Cookware Set,Home & Kitchen,South,Online,2.0,12999.0,25998.0,5.0,Pending,Ananya Singh
+ORD-1194,2025-08-30,CUST-0113,Laptop,Electronics,South,Online,7.0,1499.0,10493.0,5.0,Pending,Kabir Khan
+ORD-1195,2025-06-14,CUST-0137,Sunscreen,Beauty,North,Online,4.0,999.0,3996.0,5.0,Pending,Ishaan Mehta
+ORD-1196,2025-01-19,CUST-0151,Smartphone,Electronics,West,Retail Store,7.0,499.0,3493.0,3.0,Paid,Aarav Sharma
+ORD-1197,2025-05-26,CUST-0159,Blender,Home & Kitchen,Central,Phone Order,2.0,1499.0,2998.0,2.0,Refunded,Vikram Rao
+ORD-1198,2025-08-23,CUST-0133,T-Shirt,Clothing,South,Online,6.0,499.0,2994.0,3.0,Failed,Sara Thomas
+ORD-1199,2025-09-21,CUST-0142,Jeans,Clothing,North,Phone Order,7.0,2499.0,17493.0,1.0,Pending,Rohan Verma
+ORD-1200,2025-05-14,CUST-0150,Shampoo,Beauty,South,Phone Order,4.0,199.0,796.0,3.0,Refunded,Vikram Rao
+ORD-1201,2025-12-01,CUST-0147,Badminton Racket,Sports,South,Online,1.0,999.0,999.0,1.0,Refunded,Vikram Rao
+ORD-1202,2025-11-24,CUST-0138,Sneakers,Clothing,East,Retail Store,5.0,299.0,1495.0,2.0,Pending,Meera Joshi
+ORD-1203,2025-12-26,CUST-0171,Sneakers,Clothing,West,Retail Store,6.0,2499.0,14994.0,2.0,Paid,Ishaan Mehta
+ORD-1204,2025-10-16,CUST-0115,Perfume,Beauty,North,Retail Store,6.0,299.0,1794.0,5.0,Pending,Rohan Verma
+ORD-1205,2025-12-15,CUST-0127,Blender,Home & Kitchen,Central,Phone Order,8.0,299.0,2392.0,1.0,Refunded,Aarav Sharma
+ORD-1206,2025-01-17,CUST-0108,Moisturizer,Beauty,Central,Phone Order,7.0,3999.0,27993.0,3.0,Paid,Kabir Khan
+ORD-1207,2025-02-07,CUST-0106,Mixer,Home & Kitchen,West,Mobile App,4.0,12999.0,51996.0,1.0,Paid,Priya Patel
+ORD-1208,2025-04-03,CUST-0118,Face Wash,Beauty,West,Mobile App,5.0,2499.0,12495.0,3.0,Refunded,Kabir Khan
+ORD-1209,2025-06-28,CUST-0116,Face Wash,Beauty,South,Phone Order,3.0,45999.0,137997.0,5.0,Pending,Ananya Singh
+ORD-1210,2025-12-11,CUST-0170,Laptop,Electronics,West,Phone Order,5.0,3999.0,19995.0,2.0,Pending,Meera Joshi
+ORD-1211,2025-02-27,CUST-0105,Cookware Set,Home & Kitchen,West,Online,5.0,799.0,3995.0,2.0,Pending,Priya Patel
+ORD-1212,2025-11-03,CUST-0107,Keyboard,Electronics,South,Online,1.0,3999.0,3999.0,4.0,Refunded,Ananya Singh
+ORD-1213,2025-09-15,CUST-0138,Cricket Bat,Sports,South,Mobile App,1.0,499.0,499.0,5.0,Failed,Ananya Singh
+ORD-1214,2025-06-03,CUST-0136,Cookware Set,Home & Kitchen,North,Retail Store,4.0,2499.0,9996.0,4.0,Refunded,Aarav Sharma
+ORD-1215,2025-07-29,CUST-0120,Water Bottle,Home & Kitchen,East,Phone Order,6.0,2499.0,14994.0,2.0,Refunded,Ananya Singh
+ORD-1216,2025-01-30,CUST-0172,Jacket,Clothing,West,Phone Order,3.0,3999.0,11997.0,5.0,Pending,Kabir Khan
+ORD-1217,2025-11-28,CUST-0111,Jacket,Clothing,West,Mobile App,4.0,1499.0,5996.0,1.0,Pending,Aarav Sharma
+ORD-1218,2025-04-07,CUST-0176,Water Bottle,Home & Kitchen,Central,Retail Store,1.0,299.0,299.0,4.0,Pending,Neha Gupta
+ORD-1219,2025-03-02,CUST-0162,Mixer,Home & Kitchen,South,Retail Store,4.0,799.0,3196.0,4.0,Pending,Ishaan Mehta
+ORD-1220,2025-10-01,CUST-0146,Desk Lamp,Home & Kitchen,East,Mobile App,5.0,3999.0,27993.0,3.0,Refunded,Meera Joshi
+ORD-1221,2025-07-09,CUST-0141,Monitor,Electronics,West,Online,6.0,799.0,4794.0,5.0,Pending,Rohan Verma
+ORD-1222,2025-03-20,CUST-0126,Headphones,Electronics,East,Retail Store,7.0,999.0,6993.0,4.0,Pending,Meera Joshi
+ORD-1223,2025-11-25,CUST-0163,Yoga Mat,Sports,West,Retail Store,5.0,3999.0,19995.0,3.0,Pending,Rohan Verma
+ORD-1224,2025-11-25,CUST-0108,Running Shoes,Sports,Central,Online,3.0,5999.0,17997.0,1.0,Paid,Aarav Sharma
+ORD-1225,2025-12-29,CUST-0120,Moisturizer,Beauty,North,Retail Store,4.0,299.0,1196.0,5.0,Refunded,Neha Gupta
+ORD-1226,2025-09-07,CUST-0103,Keyboard,Electronics,North,Phone Order,8.0,45999.0,367992.0,1.0,Paid,Ishaan Mehta
+ORD-1227,2025-09-15,CUST-0156,Blender,Home & Kitchen,South,Online,5.0,199.0,995.0,1.0,Pending,Ananya Singh
+ORD-1228,2025-05-17,CUST-0151,Hoodie,Clothing,North,Mobile App,5.0,1499.0,7495.0,4.0,Refunded,Sara Thomas
+ORD-1229,2025-02-11,CUST-0105,Jeans,Clothing,North,Phone Order,5.0,45999.0,229995.0,4.0,Refunded,Ishaan Mehta
+ORD-1230,2025-02-12,CUST-0164,Face Wash,Beauty,West,Mobile App,1.0,499.0,499.0,5.0,Paid,Ishaan Mehta
+ORD-1231,2025-09-01,CUST-0135,Smartphone,Electronics,North,Online,4.0,12999.0,51996.0,3.0,Paid,Rohan Verma
+ORD-1232,2025-03-15,CUST-0151,Mixer,Home & Kitchen,North,Mobile App,4.0,12999.0,51996.0,2.0,Pending,Neha Gupta
+ORD-1233,2025-03-13,CUST-0111,Perfume,Beauty,Central,Mobile App,6.0,2499.0,14994.0,1.0,Paid,Kabir Khan
+ORD-1234,2025-11-11,CUST-0177,T-Shirt,Clothing,West,Mobile App,6.0,12999.0,77994.0,1.0,Failed,Meera Joshi
+ORD-1235,2025-07-12,CUST-0156,Moisturizer,Beauty,South,Phone Order,6.0,5999.0,35994.0,1.0,Failed,Ananya Singh
+ORD-1236,2025-07-14,CUST-0120,Laptop,Electronics,West,Mobile App,5.0,499.0,2495.0,3.0,Paid,Priya Patel
+ORD-1237,2025-05-19,CUST-0114,Headphones,Electronics,South,Online,8.0,1499.0,11992.0,2.0,Refunded,Meera Joshi
+ORD-1238,2025-01-14,CUST-0112,Badminton Racket,Sports,East,Online,7.0,299.0,2093.0,5.0,Failed,Kabir Khan
+ORD-1239,2025-02-13,CUST-0172,Headphones,Electronics,South,Retail Store,7.0,2499.0,17493.0,4.0,Pending,Rohan Verma
+ORD-1240,2025-03-16,CUST-0109,Desk Lamp,Home & Kitchen,South,Phone Order,5.0,3999.0,19995.0,3.0,Refunded,Vikram Rao
+ORD-1241,2025-05-07,CUST-0164,Face Wash,Beauty,Central,Retail Store,6.0,999.0,5994.0,4.0,Paid,Rohan Verma
+ORD-1242,2025-11-14,CUST-0149,Laptop,Home & Kitchen,East,Phone Order,7.0,1499.0,10493.0,3.0,Refunded,Sara Thomas
+ORD-1243,2025-12-22,CUST-0126,Jacket,Clothing,West,Mobile App,6.0,12999.0,77994.0,2.0,Refunded,Neha Gupta
+ORD-1244,2025-07-12,CUST-0136,Water Bottle,Home & Kitchen,West,Mobile App,4.0,1499.0,5996.0,1.0,Pending,Sara Thomas
+ORD-1245,2025-12-29,CUST-0127,Cricket Bat,Sports,West,Mobile App,1.0,3999.0,3999.0,1.0,Refunded,Meera Joshi
+ORD-1246,2025-12-04,CUST-0120,Jacket,Clothing,West,Phone Order,4.0,999.0,3996.0,1.0,Refunded,Sara Thomas
+ORD-1247,2025-09-17,CUST-0154,Perfume,Beauty,Central,Online,7.0,5999.0,41993.0,3.0,Paid,Priya Patel
+ORD-1248,2025-11-10,CUST-0106,Jacket,Clothing,Central,Phone Order,3.0,45999.0,137997.0,3.0,Refunded,Priya Patel
+ORD-1249,2025-09-19,CUST-0167,Laptop,Electronics,Central,Retail Store,5.0,799.0,3995.0,4.0,Failed,Kabir Khan
+ORD-1250,2025-01-13,CUST-0162,Perfume,Beauty,North,Mobile App,3.0,1499.0,4497.0,4.0,Paid,Priya Patel
+ORD-1251,2025-08-22,CUST-0127,Jacket,Clothing,Central,Phone Order,5.0,1499.0,7495.0,3.0,Refunded,Priya Patel
+ORD-1252,2025-06-03,CUST-0106,Sunscreen,Beauty,North,Online,6.0,299.0,1794.0,3.0,Paid,Rohan Verma
+ORD-1253,2025-03-23,CUST-0143,Hoodie,Clothing,Central,Phone Order,3.0,5999.0,17997.0,4.0,Pending,Kabir Khan
+ORD-1254,2025-01-15,CUST-0179,Jeans,Clothing,South,Phone Order,7.0,2499.0,17493.0,5.0,Refunded,Kabir Khan
+ORD-1255,2025-12-27,CUST-0109,Smartphone,Electronics,Central,Online,4.0,999.0,3996.0,5.0,Pending,Neha Gupta
+ORD-1256,2025-05-15,CUST-0163,Cookware Set,Home & Kitchen,Central,Mobile App,8.0,299.0,2392.0,5.0,Refunded,Sara Thomas
+ORD-1257,2025-06-30,CUST-0159,Perfume,Beauty,Central,Retail Store,2.0,1499.0,2998.0,3.0,Paid,Rohan Verma
+ORD-1258,2025-03-01,CUST-0124,Mixer,Home & Kitchen,East,Retail Store,4.0,999.0,3996.0,5.0,Refunded,Kabir Khan
+ORD-1259,2025-04-06,CUST-0163,Cricket Bat,Sports,Central,Retail Store,7.0,2499.0,17493.0,5.0,Pending,Meera Joshi
+ORD-1260,2025-08-19,CUST-0180,Cookware Set,Home & Kitchen,North,Mobile App,3.0,1499.0,4497.0,1.0,Refunded,Rohan Verma
+ORD-1261,2025-12-17,CUST-0163,Sneakers,Clothing,West,Phone Order,8.0,1499.0,19992.0,4.0,Pending,Priya Patel
+ORD-1262,2025-01-17,CUST-0136,Football,Sports,South,Mobile App,4.0,999.0,3996.0,2.0,Refunded,Sara Thomas
+ORD-1263,2025-02-28,CUST-0135,Perfume,Beauty,Central,Mobile App,2.0,12999.0,25998.0,5.0,Paid,Meera Joshi
+ORD-1264,2025-12-01,CUST-0132,Cricket Bat,Sports,East,Online,7.0,299.0,2093.0,4.0,Failed,Neha Gupta
+ORD-1265,2025-04-18,CUST-0176,Monitor,Electronics,East,Phone Order,2.0,799.0,1598.0,2.0,Pending,Ananya Singh
+ORD-1266,2025-05-24,CUST-0177,T-Shirt,Clothing,Central,Retail Store,6.0,5999.0,35994.0,3.0,Failed,Vikram Rao
+ORD-1267,2025-07-30,CUST-0108,Yoga Mat,Sports,East,Retail Store,2.0,499.0,998.0,2.0,Pending,Rohan Verma
+ORD-1268,2025-03-14,CUST-0174,Cookware Set,Home & Kitchen,East,Phone Order,7.0,3999.0,27993.0,4.0,Refunded,Priya Patel
+ORD-1269,2025-08-21,CUST-0163,Monitor,Electronics,East,Online,5.0,1499.0,7495.0,1.0,Refunded,Neha Gupta
+ORD-1270,2025-08-08,CUST-0128,Keyboard,Electronics,West,Mobile App,7.0,799.0,5593.0,3.0,Failed,Neha Gupta
+ORD-1271,2025-09-06,CUST-0144,Badminton Racket,Sports,North,Online,3.0,12999.0,38997.0,1.0,Refunded,Aarav Sharma
+ORD-1272,2025-01-01,CUST-0155,Smartphone,Electronics,South,Retail Store,8.0,3999.0,31992.0,3.0,Pending,Vikram Rao
+ORD-1273,2025-07-10,CUST-0122,Headphones,Electronics,North,Phone Order,5.0,299.0,1495.0,3.0,Pending,Kabir Khan
+ORD-1274,2025-09-02,CUST-0110,Laptop,Electronics,South,Retail Store,1.0,799.0,799.0,5.0,Refunded,Aarav Sharma
+ORD-1275,2025-12-22,CUST-0117,Headphones,Electronics,West,Online,2.0,2499.0,4998.0,2.0,Refunded,Priya Patel
+ORD-1276,2025-06-03,CUST-0118,Laptop,Electronics,West,Retail Store,6.0,1499.0,8994.0,2.0,Paid,Ishaan Mehta
+ORD-1277,2025-06-29,CUST-0128,Football,Sports,South,Phone Order,3.0,3999.0,11997.0,5.0,Refunded,Ananya Singh
+ORD-1278,2025-10-29,CUST-0150,Laptop,Electronics,East,Phone Order,3.0,299.0,897.0,3.0,Pending,Ananya Singh
+ORD-1279,2025-11-04,CUST-0177,Mixer,Home & Kitchen,Central,Mobile App,4.0,5999.0,23996.0,1.0,Failed,Ananya Singh
+ORD-1280,2025-06-01,CUST-0107,Badminton Racket,Sports,South,Phone Order,4.0,2499.0,9996.0,4.0,Paid,Ananya Singh
+ORD-1281,2025-01-07,CUST-0147,Perfume,Beauty,East,Retail Store,2.0,5999.0,11998.0,4.0,Refunded,Neha Gupta
+ORD-1282,2025-01-09,CUST-0176,Cricket Bat,Sports,North,Online,8.0,299.0,2392.0,3.0,Pending,Aarav Sharma
+ORD-1283,2025-12-31,CUST-0165,Monitor,Electronics,West,Phone Order,5.0,45999.0,229995.0,4.0,Paid,Ishaan Mehta
+ORD-1284,2025-02-12,CUST-0140,Badminton Racket,Sports,North,Retail Store,3.0,999.0,2997.0,2.0,Failed,Kabir Khan
+ORD-1285,2025-05-03,CUST-0108,Football,Sports,South,Online,5.0,2499.0,12495.0,4.0,Paid,Meera Joshi
+ORD-1286,2025-12-08,CUST-0123,Badminton Racket,Sports,North,Online,1.0,999.0,999.0,2.0,Paid,Rohan Verma
+ORD-1287,2025-07-10,CUST-0117,Shampoo,Beauty,East,Online,5.0,499.0,2495.0,1.0,Failed,Kabir Khan
+ORD-1288,2025-12-31,CUST-0174,Blender,Home & Kitchen,North,Phone Order,2.0,999.0,1998.0,4.0,Failed,Aarav Sharma
+ORD-1289,2025-03-22,CUST-0133,Perfume,Beauty,North,Online,3.0,1499.0,4497.0,2.0,Paid,Aarav Sharma
+ORD-1290,2025-07-06,CUST-0150,Smartphone,Electronics,Central,Retail Store,1.0,3999.0,3999.0,1.0,Refunded,Ananya Singh
+ORD-1291,2025-05-19,CUST-0110,Cookware Set,Home & Kitchen,Central,Mobile App,7.0,1499.0,10493.0,1.0,Paid,Rohan Verma
+ORD-1292,2025-02-05,CUST-0160,Hoodie,Clothing,East,Mobile App,1.0,2499.0,2499.0,3.0,Paid,Ishaan Mehta
+ORD-1293,2025-05-30,CUST-0173,Face Wash,Beauty,East,Retail Store,6.0,799.0,4794.0,4.0,Failed,Sara Thomas
+ORD-1294,2025-01-04,CUST-0153,Moisturizer,Beauty,North,Retail Store,4.0,499.0,1996.0,5.0,Failed,Aarav Sharma
+ORD-1295,2025-02-23,CUST-0127,Mixer,Home & Kitchen,Central,Retail Store,7.0,999.0,6993.0,4.0,Refunded,Aarav Sharma
+ORD-1296,2025-04-29,CUST-0167,Jacket,Clothing,West,Mobile App,2.0,199.0,398.0,4.0,Paid,Sara Thomas
+ORD-1297,2025-07-21,CUST-0110,Keyboard,Electronics,Central,Online,3.0,45999.0,137997.0,4.0,Pending,Ananya Singh
+ORD-1298,2025-12-25,CUST-0142,Desk Lamp,Home & Kitchen,East,Phone Order,6.0,2499.0,14994.0,3.0,Pending,Priya Patel
+ORD-1299,2025-02-24,CUST-0122,Jeans,Clothing,West,Phone Order,2.0,499.0,998.0,3.0,Refunded,Priya Patel
+ORD-1300,2025-06-07,CUST-0160,Yoga Mat,Sports,East,Online,4.0,3999.0,15996.0,1.0,Pending,Vikram Rao
+ORD-1301,2025-03-17,CUST-0112,Football,Sports,South,Mobile App,4.0,1499.0,5996.0,4.0,Paid,Vikram Rao
+ORD-1302,2025-08-20,CUST-0172,Cookware Set,Home & Kitchen,Central,Retail Store,1.0,2499.0,2499.0,1.0,Refunded,Priya Patel
+ORD-1303,2025-04-24,CUST-0136,T-Shirt,Clothing,South,Phone Order,1.0,199.0,199.0,3.0,Paid,Sara Thomas
+ORD-1304,2025-02-03,CUST-0126,Yoga Mat,Sports,West,Retail Store,2.0,199.0,398.0,1.0,Failed,Priya Patel
+ORD-1305,2025-10-21,CUST-0156,Monitor,Electronics,West,Phone Order,1.0,499.0,499.0,1.0,Refunded,Kabir Khan
+ORD-1306,2025-05-21,CUST-0136,Jacket,Clothing,West,Retail Store,4.0,499.0,1996.0,1.0,Pending,Vikram Rao
+ORD-1307,2025-02-14,CUST-0136,Sunscreen,Beauty,West,Retail Store,8.0,199.0,1592.0,4.0,Pending,Ishaan Mehta
+ORD-1308,2025-07-03,CUST-0162,Hoodie,Clothing,Central,Phone Order,1.0,2499.0,2499.0,3.0,Failed,Kabir Khan
+ORD-1309,2025-11-02,CUST-0129,Cookware Set,Home & Kitchen,North,Mobile App,1.0,1499.0,1499.0,1.0,Refunded,Ishaan Mehta
+ORD-1310,2025-02-21,CUST-0132,Blender,Home & Kitchen,South,Mobile App,4.0,499.0,1996.0,5.0,Paid,Ananya Singh
+ORD-1311,2025-04-01,CUST-0131,Running Shoes,Sports,Central,Mobile App,6.0,499.0,2994.0,3.0,Paid,Neha Gupta
+ORD-1312,2025-04-07,CUST-0164,Badminton Racket,Sports,Central,Mobile App,3.0,12999.0,38997.0,2.0,Refunded,Aarav Sharma
+ORD-1313,2025-04-23,CUST-0103,Laptop,Electronics,Central,Phone Order,4.0,12999.0,51996.0,1.0,Failed,Sara Thomas
+ORD-1314,2025-06-15,CUST-0108,Jeans,Clothing,North,Retail Store,6.0,499.0,2994.0,5.0,Pending,Priya Patel
+ORD-1315,2025-12-27,CUST-0151,Yoga Mat,Sports,Central,Online,2.0,1499.0,2998.0,3.0,Failed,Neha Gupta
+ORD-1316,2025-09-07,CUST-0141,Jeans,Clothing,South,Mobile App,7.0,45999.0,321993.0,2.0,Pending,Kabir Khan
+ORD-1317,2025-01-01,CUST-0174,Desk Lamp,Home & Kitchen,West,Online,3.0,499.0,1497.0,2.0,Failed,Sara Thomas
+ORD-1318,2025-03-14,CUST-0143,Hoodie,Clothing,North,Retail Store,2.0,3999.0,7998.0,3.0,Failed,Rohan Verma
+ORD-1319,2025-05-16,CUST-0127,Headphones,Electronics,South,Online,8.0,199.0,1592.0,3.0,Failed,Priya Patel
+ORD-1320,2025-08-03,CUST-0122,Laptop,Electronics,West,Phone Order,7.0,3999.0,27993.0,4.0,Failed,Ishaan Mehta
+ORD-1321,2025-11-30,CUST-0129,Face Wash,Beauty,South,Phone Order,8.0,12999.0,103992.0,1.0,Paid,Vikram Rao
+ORD-1322,2025-02-07,CUST-0144,Headphones,Electronics,South,Phone Order,5.0,299.0,1495.0,2.0,Paid,Ishaan Mehta
+ORD-1323,2025-08-09,CUST-0122,Headphones,Electronics,Central,Phone Order,8.0,199.0,1592.0,2.0,Paid,Priya Patel
+ORD-1324,2025-12-23,CUST-0171,Cookware Set,Home & Kitchen,Central,Mobile App,4.0,2499.0,9996.0,3.0,Failed,Ananya Singh
+ORD-1325,2025-10-09,CUST-0163,Laptop,Electronics,South,Online,7.0,12999.0,90993.0,3.0,Paid,Kabir Khan
+ORD-1326,2025-02-19,CUST-0104,Headphones,Electronics,South,Retail Store,8.0,799.0,6392.0,3.0,Paid,Meera Joshi
+ORD-1327,2025-09-08,CUST-0134,Headphones,Electronics,North,Phone Order,7.0,3999.0,27993.0,2.0,Failed,Kabir Khan
+ORD-1328,2025-05-15,CUST-0157,Cookware Set,Home & Kitchen,West,Mobile App,8.0,199.0,1592.0,2.0,Failed,Sara Thomas
+ORD-1329,2025-12-09,CUST-0145,Smartphone,Electronics,Central,Phone Order,2.0,299.0,598.0,5.0,Pending,Ishaan Mehta
+ORD-1330,2025-12-18,CUST-0161,Monitor,Electronics,Central,Retail Store,7.0,5999.0,41993.0,4.0,Failed,Priya Patel
+ORD-1331,2025-08-18,CUST-0123,Face Wash,Beauty,South,Retail Store,3.0,299.0,897.0,2.0,Pending,Aarav Sharma
+ORD-1332,2025-11-18,CUST-0119,Face Wash,Beauty,Central,Mobile App,7.0,799.0,5593.0,3.0,Paid,Priya Patel
+ORD-1333,2025-06-16,CUST-0136,Perfume,Beauty,Central,Phone Order,7.0,5999.0,41993.0,1.0,Refunded,Priya Patel
+ORD-1334,2025-10-29,CUST-0175,Moisturizer,Beauty,North,Online,3.0,12999.0,5996.0,5.0,Paid,Vikram Rao
+ORD-1335,2025-07-16,CUST-0163,Yoga Mat,Sports,Central,Phone Order,7.0,999.0,6993.0,1.0,Pending,Vikram Rao
+ORD-1336,2025-07-22,CUST-0143,Moisturizer,Beauty,South,Online,7.0,199.0,1393.0,4.0,Failed,Neha Gupta
+ORD-1337,2025-05-24,CUST-0163,Headphones,Electronics,North,Retail Store,5.0,999.0,4995.0,2.0,Failed,Meera Joshi
+ORD-1338,2025-11-27,CUST-0112,Desk Lamp,Home & Kitchen,South,Phone Order,7.0,12999.0,90993.0,2.0,Refunded,Meera Joshi
+ORD-1339,2025-03-23,CUST-0109,Yoga Mat,Sports,East,Phone Order,1.0,5999.0,5999.0,2.0,Paid,Rohan Verma
+ORD-1340,2025-01-17,CUST-0159,Jeans,Clothing,North,Mobile App,1.0,799.0,799.0,2.0,Failed,Neha Gupta
+ORD-1341,2025-03-05,CUST-0104,Perfume,Beauty,South,Mobile App,7.0,45999.0,321993.0,4.0,Refunded,Rohan Verma
+ORD-1342,2025-03-25,CUST-0134,Perfume,Beauty,North,Mobile App,6.0,1499.0,8994.0,1.0,Refunded,Aarav Sharma
+ORD-1343,2025-11-28,CUST-0129,Hoodie,Clothing,South,Mobile App,4.0,799.0,3196.0,4.0,Paid,Aarav Sharma
+ORD-1344,2025-01-05,CUST-0129,Moisturizer,Beauty,East,Mobile App,3.0,12999.0,38997.0,3.0,Refunded,Kabir Khan
+ORD-1345,2025-08-27,CUST-0139,Water Bottle,Home & Kitchen,Central,Phone Order,5.0,799.0,3995.0,5.0,Paid,Aarav Sharma
+ORD-1346,2025-12-17,CUST-0114,Yoga Mat,Sports,West,Online,5.0,999.0,4995.0,3.0,Failed,Neha Gupta
+ORD-1347,2025-03-18,CUST-0167,Desk Lamp,Home & Kitchen,South,Online,5.0,799.0,3995.0,5.0,Refunded,Neha Gupta
+ORD-1348,2025-05-13,CUST-0154,T-Shirt,Clothing,West,Phone Order,8.0,999.0,7992.0,1.0,Pending,Neha Gupta
+ORD-1349,2025-07-03,CUST-0165,Hoodie,Clothing,East,Retail Store,8.0,45999.0,367992.0,5.0,Pending,Vikram Rao
+ORD-1350,2025-10-14,CUST-0124,Monitor,Electronics,East,Online,3.0,999.0,2997.0,2.0,Failed,Ananya Singh
+ORD-1351,2025-05-14,CUST-0175,Water Bottle,Home & Kitchen,East,Phone Order,6.0,1499.0,8994.0,1.0,Refunded,Aarav Sharma
+ORD-1352,2025-04-10,CUST-0165,Badminton Racket,Sports,North,Phone Order,2.0,3999.0,7998.0,5.0,Failed,Kabir Khan
+ORD-1353,2025-06-25,CUST-0153,Smartphone,Electronics,Central,Phone Order,3.0,799.0,2397.0,2.0,Failed,Rohan Verma
+ORD-1354,2025-04-01,CUST-0141,Monitor,Electronics,North,Online,6.0,45999.0,275994.0,4.0,Failed,Ananya Singh
+ORD-1355,2025-02-15,CUST-0117,Hoodie,Clothing,Central,Phone Order,3.0,3999.0,11997.0,4.0,Refunded,Kabir Khan
+ORD-1356,2025-10-01,CUST-0126,Sunscreen,Beauty,East,Online,1.0,199.0,199.0,3.0,Pending,Aarav Sharma
+ORD-1357,2025-06-09,CUST-0117,Smartphone,Electronics,North,Phone Order,4.0,1499.0,5996.0,5.0,Failed,Rohan Verma
+ORD-1358,2025-08-22,CUST-0167,Laptop,Electronics,Central,Mobile App,5.0,999.0,4995.0,4.0,Pending,Neha Gupta
+ORD-1359,2025-07-26,CUST-0103,Shampoo,Beauty,South,Retail Store,4.0,499.0,1996.0,2.0,Pending,Aarav Sharma
+ORD-1360,2025-07-07,CUST-0105,Badminton Racket,Sports,West,Mobile App,3.0,299.0,897.0,5.0,Paid,Sara Thomas
+ORD-1361,2025-12-20,CUST-0115,Laptop,Electronics,West,Phone Order,1.0,199.0,199.0,4.0,Paid,Ishaan Mehta
+ORD-1362,2025-12-22,CUST-0102,Water Bottle,Home & Kitchen,East,Phone Order,3.0,799.0,2397.0,1.0,Failed,Sara Thomas
+ORD-1363,2025-09-19,CUST-0180,Cricket Bat,Sports,North,Mobile App,7.0,299.0,2093.0,1.0,Paid,Meera Joshi
+ORD-1364,2025-09-25,CUST-0126,Hoodie,Clothing,East,Phone Order,4.0,999.0,3996.0,3.0,Pending,Aarav Sharma
+ORD-1365,2025-06-19,CUST-0131,Running Shoes,Sports,North,Online,4.0,3999.0,15996.0,1.0,Paid,Sara Thomas
+ORD-1366,2025-02-08,CUST-0113,Moisturizer,Beauty,East,Retail Store,2.0,5999.0,11998.0,4.0,Failed,Vikram Rao
+ORD-1367,2025-01-21,CUST-0138,Face Wash,Beauty,East,Mobile App,2.0,499.0,998.0,4.0,Paid,Priya Patel
+ORD-1368,2025-11-28,CUST-0122,Laptop,Electronics,East,Mobile App,3.0,45999.0,137997.0,4.0,Failed,Priya Patel
+ORD-1369,2025-07-25,CUST-0152,Desk Lamp,Home & Kitchen,West,Mobile App,3.0,299.0,897.0,4.0,Refunded,Kabir Khan
+ORD-1370,2025-03-23,CUST-0114,T-Shirt,Clothing,West,Phone Order,3.0,199.0,597.0,5.0,Refunded,Rohan Verma
+ORD-1371,2025-01-15,CUST-0117,Running Shoes,Sports,West,Phone Order,6.0,12999.0,77994.0,3.0,Refunded,Meera Joshi
+ORD-1372,2025-06-10,CUST-0102,Laptop,Electronics,Central,Retail Store,5.0,45999.0,229995.0,3.0,Paid,Kabir Khan
+ORD-1373,2025-12-13,CUST-0150,Sneakers,Clothing,South,Online,6.0,45999.0,275994.0,1.0,Pending,Ishaan Mehta
+ORD-1374,2025-09-09,CUST-0142,Sunscreen,Beauty,South,Mobile App,3.0,299.0,897.0,3.0,Paid,Ishaan Mehta
+ORD-1375,2025-05-01,CUST-0111,Hoodie,Clothing,West,Phone Order,7.0,2499.0,17493.0,5.0,Refunded,Priya Patel
+ORD-1376,2025-09-12,CUST-0103,Sunscreen,Beauty,North,Phone Order,6.0,299.0,1794.0,4.0,Paid,Ishaan Mehta
+ORD-1377,2025-11-13,CUST-0139,Football,Sports,Central,Phone Order,2.0,12999.0,25998.0,4.0,Failed,Neha Gupta
+ORD-1378,2025-10-14,CUST-0180,Smartphone,Electronics,Central,Phone Order,8.0,1499.0,11992.0,3.0,Refunded,Priya Patel
+ORD-1379,2025-07-01,CUST-0138,Smartphone,Electronics,Central,Mobile App,1.0,1499.0,1499.0,1.0,Paid,Rohan Verma
+ORD-1380,2025-05-11,CUST-0179,Moisturizer,Beauty,South,Retail Store,7.0,299.0,2093.0,1.0,Refunded,Ananya Singh
+ORD-1381,2025-08-01,CUST-0106,Moisturizer,Beauty,Central,Online,6.0,299.0,1794.0,4.0,Refunded,Sara Thomas
+ORD-1382,2025-09-29,CUST-0107,Cricket Bat,Sports,Central,Phone Order,8.0,199.0,1592.0,5.0,Refunded,Ishaan Mehta
+ORD-1383,2025-02-23,CUST-0150,Hoodie,Clothing,Central,Mobile App,3.0,499.0,1497.0,5.0,Refunded,Kabir Khan
+ORD-1384,2025-06-25,CUST-0138,Cricket Bat,Sports,West,Retail Store,5.0,2499.0,12495.0,2.0,Refunded,Sara Thomas
+ORD-1385,2025-11-20,CUST-0128,Yoga Mat,Sports,South,Retail Store,6.0,5999.0,35994.0,5.0,Failed,Neha Gupta
+ORD-1386,2025-06-30,CUST-0172,Jeans,Clothing,West,Phone Order,6.0,299.0,1794.0,5.0,Failed,Kabir Khan
+ORD-1387,2025-07-15,CUST-0119,Keyboard,Electronics,North,Online,2.0,199.0,398.0,2.0,Failed,Rohan Verma
+ORD-1388,2025-12-20,CUST-0138,Desk Lamp,Home & Kitchen,South,Online,3.0,199.0,597.0,3.0,Refunded,Priya Patel
+ORD-1389,2025-10-15,CUST-0150,Badminton Racket,Sports,South,Mobile App,4.0,45999.0,183996.0,1.0,Refunded,Kabir Khan
+ORD-1390,2025-05-09,CUST-0126,Shampoo,Beauty,Central,Phone Order,1.0,199.0,199.0,2.0,Failed,Sara Thomas
+ORD-1391,2025-05-31,CUST-0158,Badminton Racket,Sports,South,Online,4.0,799.0,3196.0,2.0,Pending,Ishaan Mehta
+ORD-1392,2025-05-23,CUST-0172,Monitor,Electronics,East,Retail Store,1.0,2499.0,2499.0,2.0,Failed,Aarav Sharma
