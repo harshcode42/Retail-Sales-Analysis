@@ -1,10 +1,10 @@
-# Retail-Sales-Analysis
+# Retail Sales Analysis
 
 ## Project Overview
 
-This project analyzes retail sales data using Python, Pandas, Matplotlib, Seaborn and SQLite.
+This project focuses on analyzing retail sales data using Python, Pandas, NumPy, Matplotlib, Seaborn, and SQLite.
 
-The objective is to clean the dataset, explore sales patterns, visualize business performance and extract meaningful business insights.
+The objective is to clean and analyze retail sales data, identify sales trends, explore category and regional performance, and extract meaningful business insights.
 
 ## Tools & Technologies
 
@@ -41,104 +41,119 @@ Retail-Sales-Analysis/
 
 ## Project Workflow
 
-1. Load and inspect the retail dataset.
-2. Identify and clean missing values.
-3. Perform exploratory data analysis (EDA).
-4. Create sales visualizations.
-5. Load cleaned data into SQLite.
-6. Execute SQL queries.
-7. Extract five business insights.
+1. Loaded and inspected the retail sales dataset.
+2. Identified and handled missing values.
+3. Cleaned and prepared the dataset using Pandas.
+4. Performed Exploratory Data Analysis (EDA).
+5. Created visualizations to understand sales patterns.
+6. Loaded cleaned data into an SQLite database.
+7. Performed SQL queries to analyze business performance.
+8. Extracted five key business insights.
 
 ## Visualizations
 
-### 1. Category Sales
+### 1. Category-wise Sales
 
 ![Category Sales](charts/category_sales.png)
 
-### 2. Region Sales
+### 2. Region-wise Sales
 
 ![Region Sales](charts/region_sales.png)
 
-### 3. Monthly Sales
+### 3. Monthly Sales Trend
 
 ![Monthly Sales](charts/monthly_sales.png)
 
-### 4. Payment Counts
+### 4. Payment Status Analysis
 
 ![Payment Counts](charts/payment_counts.png)
 
-### 5. Product Sales
+### 5. Product-wise Sales
 
 ![Product Sales](charts/product_sales.png)
 
-## Business Insights
+## Key Business Insights
 
-### 1. Category-wise Sales Performance
+### 1. Category Performance
 
 - Highest Revenue Category: Electronics
 - Total Revenue: ₹3,113,768.00
 - Lowest Revenue Category: Home & Kitchen
 - Total Revenue: ₹1,012,809.00
 
-**Finding:** Electronics generated the highest revenue, while Home & Kitchen generated the lowest revenue among the product categories.
+**Insight:** Electronics generated the highest revenue among all product categories, while Home & Kitchen generated the lowest.
 
-### 2. Region-wise Sales Performance
+### 2. Regional Sales Performance
 
 - Highest Performing Region: East
 - Total Sales: ₹2,605,903.00
 - Lowest Performing Region: Central
 - Total Sales: ₹1,740,295.00
 
-**Finding:** The East region contributed the highest sales, whereas Central recorded the lowest sales.
+**Insight:** The East region recorded the highest sales, whereas Central recorded the lowest sales.
 
 ### 3. Monthly Sales Trends
 
 - Highest Sales Month: September 2025
-- Total Sales: ₹1,908,353.00
+- Monthly Sales: ₹1,908,353.00
 - Lowest Sales Month: May 2025
-- Total Sales: ₹340,992.00
+- Monthly Sales: ₹340,992.00
 
-**Finding:** September recorded the highest monthly sales, while May recorded the lowest.
+**Insight:** September 2025 recorded the highest monthly sales, while May 2025 recorded the lowest.
 
 ### 4. Payment Status Analysis
 
-- Most Frequent Payment Status: Refunded
+- Most Frequent Status: Refunded
 - Number of Orders: 122
-- Least Frequent Payment Status: Failed
+- Least Frequent Status: Failed
 - Number of Orders: 86
 
-**Finding:** Refunded was the most frequent payment status. This deserves further investigation to understand refund patterns.
+**Insight:** Refunded was the most frequent payment status, indicating an opportunity to investigate refund patterns and understand their causes.
 
-### 5. Product-wise Revenue Performance
+### 5. Product Performance
 
 - Highest Revenue Product: Laptop
 - Total Revenue: ₹1,036,248.00
 - Lowest Revenue Product: Cookware Set
 - Total Revenue: ₹137,121.00
 
-**Finding:** Laptops generated the highest product revenue, while Cookware Sets generated the lowest.
+**Insight:** Laptops generated the highest revenue among individual products, while Cookware Sets generated the lowest.
 
-## How to Run the Project
+## How to Run
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/harshcode42/Retail-Sales-Analysis
+git clone https://github.com/harshcode42/Retail-Sales-Analysis.git
 ```
 
-### 2. Navigate to the project
+### 2. Navigate to the Project
 
 ```bash
 cd Retail-Sales-Analysis
 ```
 
-### 3. Install dependencies
+### 3. Create Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### 4. Activate Virtual Environment
+
+Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Launch Jupyter Notebook
+### 6. Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
@@ -149,3 +164,5 @@ Open `Retail.ipynb` and run the notebook cells.
 ## Author
 
 Harshwardhan Suryavanshi
+
+GitHub: https://github.com/harshcode42
